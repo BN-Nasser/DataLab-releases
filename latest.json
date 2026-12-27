@@ -1,10 +1,10 @@
 {
-  "versionCode": 57,
-  "versionName": "2.9.37",
-  "apkUrl": "https://github.com/BN-Nasser/DataLab-releases/releases/download/v2.9.37/DataLab-2.9.37.apk",
-  "sha256": "318fc9d9838f342bc21ee9780cf961671bd20d0555e83358e183e845ec545005",
+  "versionCode": 58,
+  "versionName": "2.9.38",
+  "apkUrl": "https://github.com/BN-Nasser/DataLab-releases/releases/download/v2.9.38/DataLab-2.9.38.apk",
+  "sha256": "54d793f3e31c0d39469c151b421b6448ef6ae13f75b67efa07af61b23e9b9cb2",
   "size": 27249172,
-  "notes": "DataLab 2.9.37 (build 57): Load dvdrental works again.",
+  "notes": "DataLab 2.9.38 (build 58): Load dvdrental works again, loading it a second time works, and your own tables survive the reload.",
   "terminal": {
     "versionCode": 20,
     "versionName": "0.7.3-beta",
