@@ -1,10 +1,10 @@
 {
-  "versionCode": 58,
-  "versionName": "2.9.38",
-  "apkUrl": "https://github.com/BN-Nasser/DataLab-releases/releases/download/v2.9.38/DataLab-2.9.38.apk",
-  "sha256": "54d793f3e31c0d39469c151b421b6448ef6ae13f75b67efa07af61b23e9b9cb2",
-  "size": 27249172,
-  "notes": "DataLab 2.9.38 (build 58): Load dvdrental works again, loading it a second time works, and your own tables survive the reload.",
+  "versionCode": 59,
+  "versionName": "2.9.39",
+  "apkUrl": "https://github.com/BN-Nasser/DataLab-releases/releases/download/v2.9.39/DataLab-2.9.39.apk",
+  "sha256": "1dc46387eef77e9bffe44b725bd8ee507f8892521ac4b96209fc4682631afeb9",
+  "size": 27294284,
+  "notes": "DataLab 2.9.39 (build 59): the C++ editor keeps the whole screen. The file list is now a strip of file chips with a Files button, so the code sits above the keyboard instead of behind it; the code box scrolls itself and the empty suggestion strip is gone.",
   "terminal": {
     "versionCode": 21,
     "versionName": "0.7.4-beta",
