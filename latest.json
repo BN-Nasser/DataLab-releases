@@ -1,10 +1,10 @@
 {
-  "versionCode": 62,
-  "versionName": "2.9.42",
-  "apkUrl": "https://github.com/BN-Nasser/DataLab-releases/releases/download/v2.9.42/DataLab-2.9.42.apk",
-  "sha256": "7456dfb0bc0bd50db1ab4783c75d461997ab7af29a504fc0ac73a8f6792d2e52",
-  "size": 27298380,
-  "notes": "DataLab 2.9.42 (build 62): the C++ editor keeps the whole screen above the keyboard, cin works through the Input box, and the input hint disappears as soon as there is a value. New C++ files start with #include <iostream> and using namespace std; and the example uses plain cout.",
+  "versionCode": 63,
+  "versionName": "2.9.43",
+  "apkUrl": "https://github.com/BN-Nasser/DataLab-releases/releases/download/v2.9.43/DataLab-2.9.43.apk",
+  "sha256": "e494ee6bf1b05f4f529024bfa9abb1464c4712199b64d4fc07a25643a63e03f8",
+  "size": 27291130,
+  "notes": "DataLab 2.9.43 (build 63): the C++ editor keeps the whole screen above the keyboard and the line you are typing now stays a couple of lines above the bottom edge instead of being pinned to it, so you always see what you are writing and the code around it. Files stay a scrollable chip strip, and the full file browser is one tap away.",
   "terminal": {
     "versionCode": 21,
     "versionName": "0.7.4-beta",
